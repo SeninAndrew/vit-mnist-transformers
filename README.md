@@ -1,5 +1,7 @@
 # ViT on MNIST with Hugging Face Transformers
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SeninAndrew/vit-mnist-transformers/blob/main/vit_mnist_colab.ipynb)
+
 A minimal example that trains a small Vision Transformer
 (`transformers.ViTForImageClassification`, ~139k parameters, random init)
 on MNIST using `transformers.Trainer`, and reports test accuracy before and
@@ -28,5 +30,5 @@ gets above 98%.
 ## Colab
 
 `vit_mnist_colab.ipynb` is the same example as a notebook, with plots of
-predictions before and after training. Open it in Google Colab
-(File → Upload notebook), optionally switch to a GPU runtime, then run all cells.
+predictions before and after training. [Open it in Google Colab](https://colab.research.google.com/github/SeninAndrew/vit-mnist-transformers/blob/main/vit_mnist_colab.ipynb),
+optionally switch to a GPU runtime, then run all cells.
