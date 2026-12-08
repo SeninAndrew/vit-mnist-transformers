@@ -24,3 +24,9 @@ Runs in about a minute on a 4-core CPU; no GPU needed.
 "Before" is the randomly initialised model, so roughly chance (1 in 10).
 More epochs or a larger model (`hidden_size`, `num_hidden_layers`) usually
 gets above 98%.
+
+## Colab
+
+`vit_mnist_colab.ipynb` is the same example as a notebook, with plots of
+predictions before and after training. Open it in Google Colab
+(File → Upload notebook), optionally switch to a GPU runtime, then run all cells.
